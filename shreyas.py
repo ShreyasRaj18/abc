@@ -148,22 +148,7 @@ for i in List:
         print(List)
 
 
-def commonValues(dict1, dict2):
-    commonKeys = []
-    
-    for key in dict1.keys():
-        if key in dict2:
-            commonKeys.append(key)
 
-    for key in commonKeys:
-        value1 = dict1[key]
-        value2 = dict2[key]
-        print((key, value1), (key,value2))
-
-d1 = {1: 'a', 2: 'b', 3: 'c'}
-d2 = {1: 's', 4: 'd', 3: 'j'}
-
-commonValues(d1, d2)
 
 
 
