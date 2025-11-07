@@ -140,12 +140,6 @@ Giving life to all who live on Earth.''')
 #%%
 List = eval(input('Enter list: '))
 
-for i in List:
-    if i == 0:
-        List.remove(0)
-        print(List)
-        List.append(0)
-        print(List)
 
 
 
